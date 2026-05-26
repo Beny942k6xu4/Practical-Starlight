@@ -1,0 +1,24 @@
+{
+  "name": "practical-starlight",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "dev": "pnpm sync && astro dev",
+    "start": "pnpm sync && astro dev",
+    "build": "pnpm sync && astro build",
+    "build:nosync": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "6.3.7",
+    "@astrojs/starlight": "0.39.2",
+    "sharp": "0.34.3"
+  },
+  "packageManager": "pnpm@11.0.8",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
